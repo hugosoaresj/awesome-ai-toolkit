@@ -66,6 +66,7 @@ Onde "brincar com LLM" vira "colocar em produção".
 
 | Ferramenta | ⭐ | Quando usar |
 |---|---|---|
+| [vostride/agent-qa](https://github.com/vostride/agent-qa) | ~800 | Pra criar, executar e auto-reparar testes web e mobile em linguagem natural, com memória persistente de execução e integração via MCP. |
 | [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 36k | Pra programar e otimizar prompts automaticamente, em vez de tentar na mão. |
 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | 31k | Tracing, custo e prompt management self-host — observabilidade de LLM em produção. |
 | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 23k | Eval e red-teaming de prompt rodando local e em CI/CD. |
